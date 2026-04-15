@@ -1,0 +1,13 @@
+__pycache__/
+audio/*
+temp/*
+logs/*
+!audio/.gitkeep
+!temp/.gitkeep
+!logs/.gitkeep
+.venv/
+__pycache__/
+*.pyc
+pyvideotrans_bridge/logs/
+pyvideotrans_bridge/temp/
+pyvideotrans_bridge/audio/

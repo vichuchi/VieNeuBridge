@@ -1,0 +1,10 @@
+{
+  "ProfJiang": "ProfJiang.wav",
+  "ProfJiang.wav": "ProfJiang.wav",
+  "narrator": "narrator.wav",
+  "example": "../examples/audio_ref/example.wav",
+  "example_2": "../examples/audio_ref/example_2.wav",
+  "example_3": "../examples/audio_ref/example_3.wav",
+  "example_4": "../examples/audio_ref/example_4.wav",
+  "example_ngoc_huyen": "../examples/audio_ref/example_ngoc_huyen.wav"
+}
